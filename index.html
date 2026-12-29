@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#073b50"><meta name="description" content="MediCore Hospital — patient services and hospital management demo.">
+<title>MediCore | Hospital Management System</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#home"><span class="logo">✚</span><span>MediCore<small>HOSPITAL & SPECIALTY CARE</small></span></a><nav><a href="#services">Services</a><a href="#booking">Book care</a><a href="#contact">Contact</a></nav><button class="btn ghost" id="staffOpen">Hospital management portal ↗</button></header>
+<main id="home">
+<section class="hero"><div><span class="eyebrow">ADVANCED CARE · HUMAN TOUCH</span><h1>Your health.<br><em>Our priority.</em></h1><p>Access hospital services, request appointments, and reserve care facilities through one simple portal.</p><a class="btn" href="#booking">Book hospital service →</a><div class="trust"><b>24/7</b> Emergency support <span>•</span> Patient-first care</div></div><div class="hero-art"><div class="pulse">✚</div><div class="hero-note"><b>Care, connected.</b><small>From consultation to recovery.</small></div></div></section>
+<section class="stats"><div><b>24/7</b><small>Emergency support</small></div><div><b>10+</b><small>Care categories</small></div><div><b>One portal</b><small>Easy service requests</small></div></section>
+<section class="section" id="services"><div class="section-head"><div><span class="eyebrow">OUR SERVICES</span><h2>Care for every <em>need.</em></h2></div><p>Choose a service to start a request. All requests are subject to hospital confirmation and availability.</p></div><div class="cards">
+<article><i>♡</i><h3>ICU</h3><p>Intensive care unit bed request.</p></article><article><i>✚</i><h3>CCU</h3><p>Coronary care unit request.</p></article><article><i>▣</i><h3>General cabin</h3><p>Private and shared cabin requests.</p></article><article><i>♙</i><h3>OPD consultation</h3><p>Outpatient doctor appointments.</p></article><article><i>⚕</i><h3>Emergency</h3><p>Emergency care enquiry and contact request.</p></article><article><i>⌁</i><h3>Diagnostic & lab</h3><p>Laboratory and diagnostic services.</p></article><article><i>✚</i><h3>Ambulance</h3><p>Ambulance service request.</p></article><article><i>♡</i><h3>Inpatient admission</h3><p>Admission and bed availability enquiry.</p></article>
+</div></section>
+<section class="booking section" id="booking"><div class="section-head"><div><span class="eyebrow">CUSTOMER PORTAL · PUBLIC</span><h2>Request a <em>service.</em></h2></div><p>Complete the form. Keep the request ID to check the status later.</p></div>
+<form id="bookingForm" class="form">
+<div class="form-title"><div><b>Patient service request</b><small>Fields marked * are required.</small></div><span>PUBLIC PORTAL</span></div>
+<div class="fields">
+<label>Patient full name *<input name="name" required maxlength="90" placeholder="Enter patient name"></label>
+<label>Phone number *<input name="phone" required type="tel" maxlength="25" placeholder="+880 1XXXXXXXXX"></label>
+<label>Email address (Gmail or other) *<input name="email" required type="email" maxlength="120" placeholder="name@gmail.com"></label>
+<label>Service required *<select name="service" required><option value="">Select service</option><option>ICU bed request</option><option>CCU bed request</option><option>General cabin</option><option>Private cabin</option><option>OPD consultation</option><option>Emergency care enquiry</option><option>Diagnostic / Lab test</option><option>Ambulance request</option><option>Inpatient admission</option><option>Other</option></select></label>
+<label>Department / specialty<select name="department"><option value="">Select if applicable</option><option>Cardiology</option><option>Neurology</option><option>Medicine</option><option>Surgery</option><option>Orthopedics</option><option>Pediatrics</option><option>Gynecology</option><option>Other</option></select></label>
+<label>Preferred date<input name="date" type="date" id="requestDate"></label>
+<label>Preferred time<select name="time"><option value="">Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Night / urgent</option></select></label>
+<label>Number of attendants / beds<input name="quantity" type="number" min="1" max="10" value="1"></label>
+<label class="wide">Address<textarea name="address" rows="2" maxlength="250" placeholder="Patient address"></textarea></label>
+<label class="wide">Additional details<textarea name="details" rows="3" maxlength="600" placeholder="Briefly describe the request (do not include highly sensitive medical details)"></textarea></label>
+</div><div class="form-end"><p>Submitting this form sends a demo request only. It does not confirm a bed, appointment, ambulance, or emergency response.</p><button class="btn" type="submit">Submit request →</button></div><div id="bookingMessage" class="message" role="status"></div>
+</form></section>
+<section class="track"><div><span class="eyebrow">REQUEST TRACKING</span><h2>Check your <em>request.</em></h2><p>Enter the request ID you received after submission.</p></div><form id="trackForm"><input id="trackId" required placeholder="MC-XXXXXX"><button class="btn light">Track status →</button><div id="trackResult" class="message"></div></form></section>
+<section class="section" id="contact"><div class="section-head"><div><span class="eyebrow">IMPORTANT</span><h2>Need urgent <em>help?</em></h2></div><p>This educational demo is not monitored for emergencies. For urgent medical care, contact local emergency services or visit a hospital directly.</p></div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="logo">✚</span><span>MediCore<small>HOSPITAL & SPECIALTY CARE</small></span></a><p>Care with clarity. People at the center.</p><small>© 2026 MediCore · Educational demo</small></footer>
+<div class="overlay hidden" id="loginOverlay"><form class="login panel" id="loginForm"><button type="button" class="x" id="loginClose">×</button><span class="eyebrow">AUTHORIZED PERSONNEL</span><h2>Hospital management portal</h2><p>Sign in to manage demo requests and hospital records.</p><label>Username<input name="username" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="btn full">Sign in →</button><div id="loginMessage" class="message"></div><small class="demo">Demo credentials: admin / MediCore@2026</small></form></div>
+<div class="admin hidden" id="admin"><aside><a class="brand"><span class="logo">✚</span><span>MediCore<small>MANAGEMENT PORTAL</small></span></a><p class="eyebrow">WORKSPACE</p><button class="nav active" data-tab="overview">▦ Overview</button><button class="nav" data-tab="requests">▤ Service requests</button><button class="nav" data-tab="patients">♙ Patient directory</button><button class="nav" data-tab="settings">⚙ Data & settings</button><div class="aside-bottom"><b>Hospital Administrator</b><small>Demo account</small><button class="btn ghost" id="logout">Sign out ↗</button></div></aside>
+<section class="admin-main"><header class="admin-head"><div><span class="eyebrow">MEDICORE / MANAGEMENT</span><h1 id="adminTitle">Overview</h1><p>Manage customer requests saved in this browser.</p></div><button class="btn" id="exportBtn">Export JSON ↓</button></header><div id="adminContent"></div></section></div>
+<script src="app.js"></script></body></html>
