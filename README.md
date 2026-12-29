@@ -4,7 +4,7 @@ MediCore is a modern, responsive hospital management demonstration with two port
 
 ## Live view
 
-Add your GitHub Pages URL here after publishing the repository.
+https://kawsarmoral.github.io/Hospital-Management-System/
 
 ## Special Note
 
@@ -145,9 +145,9 @@ The admin username and password are included in client-side JavaScript. Anyone c
 
 ## Developer
 
-- Developer: [Add your name]
-- GitHub: [Add your GitHub profile]
-- Email: [Add your email address]
+- Developer: Kawsar Moral
+- GitHub: kawsherahammad55@gmail.com
+- Email:  https://github.com/kawsarmoral
 
 ## License
 
